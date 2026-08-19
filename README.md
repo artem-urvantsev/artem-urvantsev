@@ -1,16 +1,22 @@
-## Hi there 👋
+# Hi, I'm Artem 👋
 
-<!--
-**artem-urvantsev/artem-urvantsev** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I'm a Python backend developer in training at Yandex Practicum. I have professional experience in SEO and am currently transitioning into backend development.
 
-Here are some ideas to get you started:
+## Current focus
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- Python backend development
+- Django
+- Databases and SQL
+- Git and GitHub
+
+## Learning
+
+I have completed coursework in Python fundamentals, advanced Python, algorithms and data structures, and Django. I am currently studying databases and SQL.
+
+## Projects
+
+I'm building educational and personal backend projects. Public project descriptions will be added as they are completed.
+
+## Contact
+
+- [LinkedIn](https://www.linkedin.com/in/artem-urvantsev/)
